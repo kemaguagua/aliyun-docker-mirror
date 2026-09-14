@@ -1,4 +1,4 @@
-minio/minio
+
 nyanmisaka/jellyfin:latest
 ghcr.io/imagegenius/immich:latest
 metacubex/mihomo:latest
