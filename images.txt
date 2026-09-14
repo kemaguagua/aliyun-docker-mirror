@@ -53,3 +53,8 @@ hujinbo23/dst-admin-go
 ghcr.io/fpsacha/zomboid-panel:latest
 ghcr.io/fpsacha/zomboid-panel:aio
 ghcr.io/fpsacha/zomboid-panel:updater
+crowdsecurity/crowdsec:v1.7.7
+netbirdio/reverse-proxy:latest
+netbirdio/netbird-server:latest
+netbirdio/dashboard:latest
+traefik:v3.6
